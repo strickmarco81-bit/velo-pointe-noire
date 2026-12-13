@@ -167,3 +167,6 @@ footer{background:var(--navy);color:var(--sand);padding:clamp(2.4rem,5vw,3.4rem)
   .hero{min-height:78vh}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+/* correctif : l’attribut hidden doit l’emporter sur display:flex */
+.modal[hidden]{display:none!important}
