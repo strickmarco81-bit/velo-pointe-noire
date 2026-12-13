@@ -39,7 +39,7 @@ const BIKES = [
   {
     id: "bmx-freestyle",
     titre: "BMX freestyle, pegs avant et arrière",
-    cat: "vtt", catLabel: "BMX",
+    cat: "bmx", catLabel: "BMX",
     prix: 60000, etat: "Bon état", quartier: "Mvoumvou",
     img: "assets/bmx.jpg",
     desc: "BMX freestyle cadre acier, guidon quatre pièces, pegs avant et arrière. Rayures d'usage sur le cadre, roulements et chaîne en bon état. Pour riders de 1,60 m et plus.",
