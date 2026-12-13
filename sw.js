@@ -1,4 +1,4 @@
-const CACHE = "velo-pn-v1";
+const CACHE = "velo-pn-v2";
 const FILES = [
   "./", "index.html", "styles.css", "app.js", "manifest.webmanifest",
   "assets/hero.jpg", "assets/vtt.jpg", "assets/ville.jpg", "assets/route.jpg",
