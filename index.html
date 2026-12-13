@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vélo Pointe-Noire — acheter, vendre, rouler</title>
+<meta name="description" content="La place du vélo à Pointe-Noire, Congo-Brazzaville : guide pour vendre son vélo au bon prix et vélos à vendre dans les six arrondissements.">
+<meta name="theme-color" content="#0B2545">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Vélo PN">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <img src="assets/icon-192.png" alt="" width="34" height="34">
+    <span>Vélo<b>Pointe-Noire</b></span>
+  </a>
+  <nav class="links">
+    <a href="#vendre">Vendre</a>
+    <a href="#velos">Vélos</a>
+    <a href="#deposer">Déposer</a>
+    <a href="#conseils">Conseils</a>
+  </nav>
+  <button class="btn ghost small" id="installBtn" hidden>Installer</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-img" src="assets/hero.jpg" alt="Cycliste sur la corniche de Pointe-Noire au coucher du soleil">
+    <div class="hero-veil"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Pointe-Noire · République du Congo</p>
+      <h1>Ton vélo vaut mieux<br>que ce que tu crois.</h1>
+      <p class="lede">Le guide clair pour vendre ton vélo au juste prix à Pointe-Noire — et une sélection de vélos prêts à rouler, du VTT au vélo de ville.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#vendre">Vendre mon vélo</a>
+        <a class="btn light" href="#velos">Voir les vélos</a>
+      </div>
+      <ul class="hero-facts">
+        <li><b>6</b> arrondissements couverts</li>
+        <li><b>60 000 – 120 000</b> FCFA, prix courants</li>
+        <li><b>0</b> frais de dépôt d'annonce</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="vendre" class="wrap">
+    <p class="eyebrow dark">Le guide</p>
+    <h2>Vendre son vélo à Pointe-Noire, étape par étape</h2>
+    <p class="intro">Un vélo se vend en une à trois semaines quand le prix est juste et les photos honnêtes. Voici la méthode qui marche sur le marché congolais.</p>
+
+    <ol class="steps">
+      <li><span class="num">01</span><h3>Fixer le bon prix</h3><p>Pars du prix d'achat neuf, retire 30 % la première année, puis 10 à 15 % par an. Regarde les annonces similaires à Pointe-Noire : un VTT 26 pouces se négocie autour de 60 000 à 120 000 FCFA.</p></li>
+      <li><span class="num">02</span><h3>Préparer le vélo</h3><p>Lave le cadre, graisse la chaîne, gonfle les pneus, règle les freins et la selle. Un vélo propre se vend 15 à 20 % plus cher, à modèle égal.</p></li>
+      <li><span class="num">03</span><h3>Photographier juste</h3><p>Cinq à huit photos à la lumière du jour, sur un mur neutre : profil côté transmission, guidon, selle, roues, et les défauts. La transparence évite les litiges.</p></li>
+      <li><span class="num">04</span><h3>Écrire l'annonce</h3><p>Titre précis : marque, modèle, taille, état. Puis l'âge du vélo, les réparations récentes, ce qui est inclus, et ton quartier exact.</p></li>
+      <li><span class="num">05</span><h3>Publier au bon endroit</h3><p>Jiji.cg, CoinAfrique Congo, Niosso, les groupes Facebook de vente de Pointe-Noire, et le bouche-à-oreille dans ton arrondissement. Publie en soirée et le week-end.</p></li>
+      <li><span class="num">06</span><h3>Vendre sans risque</h3><p>Rendez-vous en journée dans un lieu public, argent vérifié sur ton propre téléphone avant de lâcher le vélo, et un reçu signé en deux exemplaires.</p></li>
+    </ol>
+
+    <div class="panel calc">
+      <div class="calc-form">
+        <h3>Estimer mon prix en 10 secondes</h3>
+        <label>Type de vélo
+          <select id="calcType">
+            <option value="1">VTT / tout-terrain</option>
+            <option value="1.1">Vélo de ville</option>
+            <option value="1.15">Vélo de route</option>
+            <option value="0.75">Vélo enfant</option>
+            <option value="2.4">Vélo électrique</option>
+          </select>
+        </label>
+        <label>Prix d'achat neuf (FCFA)
+          <input id="calcNew" type="number" inputmode="numeric" value="150000" min="10000" step="5000">
+        </label>
+        <label>Âge du vélo
+          <select id="calcAge">
+            <option value="0.5">Moins d'un an</option>
+            <option value="1.5" selected>1 à 2 ans</option>
+            <option value="3">3 ans</option>
+            <option value="5">5 ans et plus</option>
+          </select>
+        </label>
+        <label>État
+          <select id="calcState">
+            <option value="1.05">Comme neuf</option>
+            <option value="0.92" selected>Bon état</option>
+            <option value="0.75">Usure visible</option>
+            <option value="0.55">À réparer</option>
+          </select>
+        </label>
+      </div>
+      <div class="calc-out">
+        <p class="eyebrow dark">Fourchette conseillée</p>
+        <p class="big" id="calcResult">—</p>
+        <p class="hint" id="calcHint">Affiche un prix 5 à 10 % au-dessus de ta cible pour garder une marge de négociation.</p>
+      </div>
+    </div>
+
+    <div class="where">
+      <h3>Où vendre, arrondissement par arrondissement</h3>
+      <div class="where-grid">
+        <article><h4>Lumumba</h4><p>Grand Marché, marché Plateau, Wharf. Fort passage, acheteurs pressés : idéal pour un vélo de ville.</p></article>
+        <article><h4>Mvoumvou</h4><p>La Foire, Rex, Quartier Latin. Bon terrain pour les vélos de sport et les acheteurs qui comparent.</p></article>
+        <article><h4>Tié-Tié</h4><p>Marché Liberté, Fond Tié-Tié, Mboukou. Le plus grand vivier de pièces détachées et de réparateurs.</p></article>
+        <article><h4>Loandjili</h4><p>Marchés Faubourg, Mbota, Bissongo, Makulu-Ngulu et Nkouikou. Quartier calme, proche de la plage.</p></article>
+        <article><h4>Mongo-Mpoukou</h4><p>Boumbissi, Koufoli, Loango. Achats familiaux, vélos enfant et vélos de ville.</p></article>
+        <article><h4>Ngoyo</h4><p>Mpaka, Tchimani, côte Matève. Bon réseau de connaissances : le bouche-à-oreille y est rapide.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="velos" class="wrap alt">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow dark">Disponibles maintenant</p>
+        <h2>Vélos à vendre à Pointe-Noire</h2>
+      </div>
+      <p class="intro tight">Six vélos vérifiés, visibles sur rendez-vous. Prix affichés en francs CFA, légèrement négociables devant le vélo.</p>
+    </div>
+    <div class="filters" id="filters">
+      <button class="chip active" data-f="tous">Tous</button>
+      <button class="chip" data-f="vtt">VTT</button>
+      <button class="chip" data-f="ville">Ville</button>
+      <button class="chip" data-f="route">Route</button>
+      <button class="chip" data-f="enfant">Enfant</button>
+      <button class="chip" data-f="electrique">Électrique</button>
+    </div>
+    <div class="grid" id="bikeGrid"></div>
+  </section>
+
+  <section id="deposer" class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow dark">Gratuit, sans compte</p>
+        <h2>Déposer ton annonce</h2>
+        <p class="intro">Remplis la fiche : elle est enregistrée sur ton téléphone et transformée en message prêt à envoyer sur WhatsApp. Tu gardes la main sur le prix et le rendez-vous.</p>
+        <ul class="checks">
+          <li>Photos honnêtes, lumière du jour</li>
+          <li>Prix affiché, jamais « prix sur demande »</li>
+          <li>Quartier précis pour filtrer les curieux</li>
+        </ul>
+      </div>
+      <form class="panel form" id="adForm" novalidate>
+        <div class="row">
+          <label>Titre de l'annonce<input name="titre" required placeholder="VTT 26 pouces, bon état"></label>
+          <label>Prix (FCFA)<input name="prix" type="number" inputmode="numeric" required placeholder="90000" min="5000" step="1000"></label>
+        </div>
+        <div class="row">
+          <label>Catégorie
+            <select name="cat">
+              <option value="vtt">VTT</option><option value="ville">Ville</option><option value="route">Route</option><option value="enfant">Enfant</option><option value="electrique">Électrique</option>
+            </select>
+          </label>
+          <label>État
+            <select name="etat"><option>Comme neuf</option><option selected>Bon état</option><option>Usure visible</option><option>À réparer</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label>Arrondissement
+            <select name="quartier"><option>Lumumba</option><option>Mvoumvou</option><option>Tié-Tié</option><option>Loandjili</option><option>Mongo-Mpoukou</option><option>Ngoyo</option></select>
+          </label>
+          <label>Téléphone / WhatsApp<input name="tel" inputmode="tel" placeholder="+242 06 ..."></label>
+        </div>
+        <label>Description<textarea name="desc" rows="4" placeholder="Année, taille du cadre, réparations récentes, ce qui est inclus."></textarea></label>
+        <button class="btn primary full" type="submit">Créer mon annonce</button>
+        <p class="tiny">Aucune donnée n'est envoyée à un serveur : tout reste sur cet appareil.</p>
+      </form>
+    </div>
+    <div id="myAds"></div>
+  </section>
+
+  <section id="conseils" class="wrap alt">
+    <p class="eyebrow dark">Sécurité</p>
+    <h2>Les réflexes qui évitent les ennuis</h2>
+    <div class="cards3">
+      <article class="tip"><h3>L'argent d'abord</h3><p>Le vélo ne quitte tes mains que lorsque le solde est réellement crédité. Un SMS de confirmation n'est pas une preuve : vérifie dans ton application Mobile Money ou par le code USSD de ton propre compte.</p></article>
+      <article class="tip"><h3>Un lieu public, en journée</h3><p>Station-service, entrée de marché, devant un commerce connu. Viens accompagné et préviens un proche de l'heure et du lieu.</p></article>
+      <article class="tip"><h3>Un reçu, deux signatures</h3><p>Deux exemplaires avec la date, le prix, le numéro de cadre et les noms. C'est la meilleure protection en cas de contestation.</p></article>
+      <article class="tip"><h3>Méfie-toi de la précipitation</h3><p>Un acheteur qui accepte sans voir, qui refuse le rendez-vous ou qui propose d'envoyer un coursier avec l'argent : c'est le schéma classique de l'arnaque.</p></article>
+      <article class="tip"><h3>Vérifie le numéro de cadre</h3><p>Note-le et compare-le à celui de l'annonce. Un vélo volé circule vite ; un numéro limé doit faire renoncer.</p></article>
+      <article class="tip"><h3>Fais un tour d'essai encadré</h3><p>L'acheteur essaie sur une centaine de mètres, sans sac ni téléphone à toi, pendant que tu gardes ses papiers ou son accompagnant.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <p class="brandline">Vélo<b>Pointe-Noire</b></p>
+      <p class="tiny">Place locale du vélo d'occasion. Pointe-Noire, République du Congo.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#vendre">Guide de vente</a>
+      <a href="#velos">Vélos</a>
+      <a href="#deposer">Déposer une annonce</a>
+      <a href="https://wa.me/?text=Bonjour%2C%20je%20vous%20%C3%A9cris%20au%20sujet%20d%27un%20v%C3%A9lo%20vu%20sur%20V%C3%A9lo%20Pointe-Noire" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+  <p class="tiny legal">Prix indicatifs constatés en décembre 2026 sur les annonces congolaises. Les ventes se règlent directement entre particuliers.</p>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="close" id="closeModal" aria-label="Fermer">×</button>
+    <img id="mImg" alt="">
+    <div class="modal-body">
+      <p class="eyebrow dark" id="mCat"></p>
+      <h3 id="mTitle"></h3>
+      <p class="price" id="mPrice"></p>
+      <p id="mDesc"></p>
+      <ul class="specs" id="mSpecs"></ul>
+      <div class="cta-row">
+        <a class="btn primary" id="mWa" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+        <button class="btn ghost" id="mCopy">Copier le message</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
