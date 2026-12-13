@@ -107,10 +107,12 @@ function openBike(b) {
   lastMessage = `Bonjour, je vous écris au sujet du « ${b.titre} » à ${fcfa(b.prix)}, vu sur Vélo Pointe-Noire. Est-il toujours disponible ?`;
   document.getElementById("mWa").href = waLink(lastMessage);
   modal.hidden = false;
+  modal.style.display = "flex";
   document.body.style.overflow = "hidden";
 }
 function closeModal() {
   modal.hidden = true;
+  modal.style.display = "none";
   document.body.style.overflow = "";
 }
 document.getElementById("closeModal").addEventListener("click", closeModal);
